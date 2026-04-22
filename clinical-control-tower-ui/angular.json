@@ -71,7 +71,8 @@
               "buildTarget": "clinical-control-tower-ui:build:production"
             },
             "development": {
-              "buildTarget": "clinical-control-tower-ui:build:development"
+              "buildTarget": "clinical-control-tower-ui:build:development",
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"
