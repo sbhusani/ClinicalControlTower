@@ -1,0 +1,1232 @@
+2025-10-22 14:07:43.282 -04:00 [INF] Starting Clinical Control Tower Platform
+2025-10-22 14:07:45.035 -04:00 [WRN] No store type was specified for the decimal property 'YieldRate' on entity type 'ProductionBatch'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.044 -04:00 [WRN] No store type was specified for the decimal property 'EstimatedCost' on entity type 'ProductionPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.048 -04:00 [WRN] No store type was specified for the decimal property 'PercentComplete' on entity type 'ProductionPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.051 -04:00 [WRN] No store type was specified for the decimal property 'CurrentHumidity' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.055 -04:00 [WRN] No store type was specified for the decimal property 'CurrentTemperature' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.059 -04:00 [WRN] No store type was specified for the decimal property 'MaxTemperature' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.063 -04:00 [WRN] No store type was specified for the decimal property 'MinTemperature' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.067 -04:00 [WRN] No store type was specified for the decimal property 'ShippingCost' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.071 -04:00 [WRN] No store type was specified for the decimal property 'DosesPerPatient' on entity type 'SupplyPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.078 -04:00 [WRN] No store type was specified for the decimal property 'SafetyStock' on entity type 'SupplyPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:45.084 -04:00 [WRN] No store type was specified for the decimal property 'WastageRate' on entity type 'SupplyPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.202 -04:00 [WRN] No store type was specified for the decimal property 'YieldRate' on entity type 'ProductionBatch'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.205 -04:00 [WRN] No store type was specified for the decimal property 'EstimatedCost' on entity type 'ProductionPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.207 -04:00 [WRN] No store type was specified for the decimal property 'PercentComplete' on entity type 'ProductionPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.209 -04:00 [WRN] No store type was specified for the decimal property 'CurrentHumidity' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.212 -04:00 [WRN] No store type was specified for the decimal property 'CurrentTemperature' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.216 -04:00 [WRN] No store type was specified for the decimal property 'MaxTemperature' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.220 -04:00 [WRN] No store type was specified for the decimal property 'MinTemperature' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.224 -04:00 [WRN] No store type was specified for the decimal property 'ShippingCost' on entity type 'Shipment'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.227 -04:00 [WRN] No store type was specified for the decimal property 'DosesPerPatient' on entity type 'SupplyPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.230 -04:00 [WRN] No store type was specified for the decimal property 'SafetyStock' on entity type 'SupplyPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.235 -04:00 [WRN] No store type was specified for the decimal property 'WastageRate' on entity type 'SupplyPlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-22 14:07:51.908 -04:00 [INF] Executed DbCommand (563ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [ClinicalControlTower];
+2025-10-22 14:07:52.055 -04:00 [INF] Executed DbCommand (131ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [ClinicalControlTower] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2025-10-22 14:07:52.125 -04:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-22 14:07:52.343 -04:00 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ClinicalTrials] (
+    [Id] int NOT NULL IDENTITY,
+    [TrialNumber] nvarchar(450) NOT NULL,
+    [StudyName] nvarchar(max) NOT NULL,
+    [Phase] nvarchar(max) NOT NULL,
+    [TherapeuticArea] nvarchar(max) NOT NULL,
+    [StartDate] datetime2 NOT NULL,
+    [EndDate] datetime2 NULL,
+    [Status] int NOT NULL,
+    [SponsorCompany] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ClinicalTrials] PRIMARY KEY ([Id])
+);
+2025-10-22 14:07:52.357 -04:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ManufacturingSites] (
+    [Id] int NOT NULL IDENTITY,
+    [SiteCode] nvarchar(max) NOT NULL,
+    [SiteName] nvarchar(max) NOT NULL,
+    [Country] nvarchar(max) NOT NULL,
+    [Region] nvarchar(max) NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [Capabilities] int NOT NULL,
+    [DailyCapacity] int NOT NULL,
+    [CurrentUtilization] int NOT NULL,
+    [Status] int NOT NULL,
+    [GmpCertification] nvarchar(max) NOT NULL,
+    [LastInspectionDate] datetime2 NOT NULL,
+    [NextInspectionDate] datetime2 NOT NULL,
+    [QualityRating] nvarchar(max) NOT NULL,
+    [AverageLeadTime] time NOT NULL,
+    [OnTimeDeliveryRate] decimal(5,4) NOT NULL,
+    [QualityYieldRate] decimal(5,4) NOT NULL,
+    CONSTRAINT [PK_ManufacturingSites] PRIMARY KEY ([Id])
+);
+2025-10-22 14:07:52.371 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ClinicalSites] (
+    [Id] int NOT NULL IDENTITY,
+    [SiteNumber] nvarchar(450) NOT NULL,
+    [SiteName] nvarchar(max) NOT NULL,
+    [Country] nvarchar(max) NOT NULL,
+    [Region] nvarchar(max) NOT NULL,
+    [City] nvarchar(max) NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [PrincipalInvestigator] nvarchar(max) NOT NULL,
+    [ContactEmail] nvarchar(max) NOT NULL,
+    [ContactPhone] nvarchar(max) NOT NULL,
+    [Status] int NOT NULL,
+    [ActivationDate] datetime2 NOT NULL,
+    [MaxPatientCapacity] int NULL,
+    [CurrentPatientCount] int NOT NULL,
+    [DepotAssignment] nvarchar(max) NOT NULL,
+    [StandardDeliveryTime] time NOT NULL,
+    [RequiresSpecialHandling] bit NOT NULL,
+    [StorageConditions] nvarchar(max) NOT NULL,
+    [ClinicalTrialId] int NOT NULL,
+    CONSTRAINT [PK_ClinicalSites] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ClinicalSites_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:07:52.385 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyPlans] (
+    [Id] int NOT NULL IDENTITY,
+    [PlanName] nvarchar(max) NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [ClinicalTrialId] int NOT NULL,
+    [PlanStartDate] datetime2 NOT NULL,
+    [PlanEndDate] datetime2 NOT NULL,
+    [Status] int NOT NULL,
+    [TotalPatientForecast] int NOT NULL,
+    [CurrentPatientCount] int NOT NULL,
+    [DosesPerPatient] decimal(18,2) NOT NULL,
+    [SafetyStock] decimal(18,2) NOT NULL,
+    [WastageRate] decimal(18,2) NOT NULL,
+    [ManufacturingLeadTime] time NOT NULL,
+    [DistributionLeadTime] time NOT NULL,
+    [MinimumOrderQuantity] int NOT NULL,
+    [MaximumOrderQuantity] int NOT NULL,
+    [ShelfLife] time NOT NULL,
+    [NextSupplyDate] datetime2 NULL,
+    [PredictedShortfall] int NULL,
+    [PredictedStockoutDate] datetime2 NULL,
+    [SupplyRisk] int NOT NULL,
+    [RiskMitigationPlan] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyPlans] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyPlans_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:07:52.470 -04:00 [INF] Executed DbCommand (78ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ProductionPlans] (
+    [Id] int NOT NULL IDENTITY,
+    [PlanNumber] nvarchar(max) NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [ManufacturingSiteId] int NOT NULL,
+    [PlannedStartDate] datetime2 NOT NULL,
+    [PlannedEndDate] datetime2 NOT NULL,
+    [ActualStartDate] datetime2 NULL,
+    [ActualEndDate] datetime2 NULL,
+    [PlannedQuantity] int NOT NULL,
+    [ActualQuantity] int NULL,
+    [Status] int NOT NULL,
+    [Priority] int NOT NULL,
+    [RequiredEquipment] nvarchar(max) NOT NULL,
+    [RequiredMaterials] nvarchar(max) NOT NULL,
+    [RequiredPersonnel] int NOT NULL,
+    [EstimatedCost] decimal(18,2) NOT NULL,
+    [QualitySpecifications] nvarchar(max) NOT NULL,
+    [RegulatoryRequirements] nvarchar(max) NOT NULL,
+    [GmpCompliant] bit NOT NULL,
+    [PercentComplete] decimal(18,2) NOT NULL,
+    [CurrentPhase] nvarchar(max) NOT NULL,
+    [LastUpdateDate] datetime2 NULL,
+    [Notes] nvarchar(max) NOT NULL,
+    [PredictedCompletionDate] datetime2 NULL,
+    [ProductionRisk] int NOT NULL,
+    [RiskFactors] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ProductionPlans] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ProductionPlans_ManufacturingSites_ManufacturingSiteId] FOREIGN KEY ([ManufacturingSiteId]) REFERENCES [ManufacturingSites] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:07:52.495 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [InventoryItems] (
+    [Id] int NOT NULL IDENTITY,
+    [ProductCode] nvarchar(450) NOT NULL,
+    [ProductName] nvarchar(max) NOT NULL,
+    [BatchNumber] nvarchar(450) NOT NULL,
+    [SerialNumber] nvarchar(max) NOT NULL,
+    [ExpiryDate] datetime2 NOT NULL,
+    [ManufactureDate] datetime2 NOT NULL,
+    [Quantity] int NOT NULL,
+    [Unit] nvarchar(max) NOT NULL,
+    [Status] int NOT NULL,
+    [StorageCondition] nvarchar(max) NOT NULL,
+    [Temperature] decimal(5,2) NOT NULL,
+    [Humidity] decimal(5,2) NOT NULL,
+    [CurrentLocation] nvarchar(max) NOT NULL,
+    [LocationType] int NOT NULL,
+    [LastMovementDate] datetime2 NOT NULL,
+    [SupplierName] nvarchar(max) NOT NULL,
+    [ReceivedDate] datetime2 NOT NULL,
+    [QualityStatus] nvarchar(max) NOT NULL,
+    [IsQuarantined] bit NOT NULL,
+    [QuarantineReason] nvarchar(max) NOT NULL,
+    [PredictedDepletionDate] datetime2 NULL,
+    [ReorderPoint] int NULL,
+    [SupplyRisk] int NOT NULL,
+    [ClinicalTrialId] int NULL,
+    [ClinicalSiteId] int NULL,
+    [ManufacturingSiteId] int NULL,
+    CONSTRAINT [PK_InventoryItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_InventoryItems_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]),
+    CONSTRAINT [FK_InventoryItems_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]),
+    CONSTRAINT [FK_InventoryItems_ManufacturingSites_ManufacturingSiteId] FOREIGN KEY ([ManufacturingSiteId]) REFERENCES [ManufacturingSites] ([Id])
+);
+2025-10-22 14:07:52.513 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Shipments] (
+    [Id] int NOT NULL IDENTITY,
+    [ShipmentNumber] nvarchar(max) NOT NULL,
+    [TrackingNumber] nvarchar(450) NOT NULL,
+    [Type] int NOT NULL,
+    [Status] int NOT NULL,
+    [Priority] int NOT NULL,
+    [OriginLocation] nvarchar(max) NOT NULL,
+    [DestinationLocation] nvarchar(max) NOT NULL,
+    [OriginSiteId] int NULL,
+    [DestinationSiteId] int NULL,
+    [PlannedShipDate] datetime2 NOT NULL,
+    [ActualShipDate] datetime2 NULL,
+    [PlannedDeliveryDate] datetime2 NOT NULL,
+    [ActualDeliveryDate] datetime2 NULL,
+    [CarrierName] nvarchar(max) NOT NULL,
+    [ServiceLevel] nvarchar(max) NOT NULL,
+    [ShippingCost] decimal(18,2) NOT NULL,
+    [PackagingType] nvarchar(max) NOT NULL,
+    [RequiresTemperatureControl] bit NOT NULL,
+    [MinTemperature] decimal(18,2) NULL,
+    [MaxTemperature] decimal(18,2) NULL,
+    [CurrentLocation] nvarchar(max) NOT NULL,
+    [LastLocationUpdate] datetime2 NOT NULL,
+    [CurrentTemperature] decimal(18,2) NULL,
+    [CurrentHumidity] decimal(18,2) NULL,
+    [TemperatureExcursion] bit NOT NULL,
+    [ExcursionDetails] nvarchar(max) NOT NULL,
+    [PredictedDeliveryDate] datetime2 NULL,
+    [DeliveryRisk] int NOT NULL,
+    [RiskFactors] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_Shipments] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Shipments_ClinicalSites_DestinationSiteId] FOREIGN KEY ([DestinationSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE NO ACTION,
+    CONSTRAINT [FK_Shipments_ManufacturingSites_OriginSiteId] FOREIGN KEY ([OriginSiteId]) REFERENCES [ManufacturingSites] ([Id]) ON DELETE NO ACTION
+);
+2025-10-22 14:07:52.526 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyRequests] (
+    [Id] int NOT NULL IDENTITY,
+    [RequestNumber] nvarchar(max) NOT NULL,
+    [ClinicalSiteId] int NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [RequestedQuantity] int NOT NULL,
+    [RequestDate] datetime2 NOT NULL,
+    [RequiredDate] datetime2 NOT NULL,
+    [Priority] int NOT NULL,
+    [Status] int NOT NULL,
+    [Justification] nvarchar(max) NOT NULL,
+    [RequestedBy] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyRequests] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyRequests_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:07:52.582 -04:00 [ERR] Failed executing DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyPlanItems] (
+    [Id] int NOT NULL IDENTITY,
+    [SupplyPlanId] int NOT NULL,
+    [ClinicalSiteId] int NOT NULL,
+    [PlannedDeliveryDate] datetime2 NOT NULL,
+    [PlannedQuantity] int NOT NULL,
+    [ActualQuantity] int NULL,
+    [ActualDeliveryDate] datetime2 NULL,
+    [Status] int NOT NULL,
+    CONSTRAINT [PK_SupplyPlanItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyPlanItems_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_SupplyPlanItems_SupplyPlans_SupplyPlanId] FOREIGN KEY ([SupplyPlanId]) REFERENCES [SupplyPlans] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:07:52.603 -04:00 [FTL] Application terminated unexpectedly
+Microsoft.Data.SqlClient.SqlException (0x80131904): Introducing FOREIGN KEY constraint 'FK_SupplyPlanItems_SupplyPlans_SupplyPlanId' on table 'SupplyPlanItems' may cause cycles or multiple cascade paths. Specify ON DELETE NO ACTION or ON UPDATE NO ACTION, or modify other FOREIGN KEY constraints.
+Could not create constraint or index. See previous errors.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__208_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\Users\bhusas\source\repos\Test\Program.cs:line 84
+ClientConnectionId:5ded6c39-affd-466b-8421-603bae646882
+Error Number:1785,State:0,Class:16
+2025-10-22 14:09:21.456 -04:00 [INF] Starting Clinical Control Tower Platform
+2025-10-22 14:09:24.072 -04:00 [INF] Executed DbCommand (101ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-22 14:09:24.306 -04:00 [INF] Executed DbCommand (197ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-22 14:09:25.267 -04:00 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ClinicalTrials] (
+    [Id] int NOT NULL IDENTITY,
+    [TrialNumber] nvarchar(450) NOT NULL,
+    [StudyName] nvarchar(max) NOT NULL,
+    [Phase] nvarchar(max) NOT NULL,
+    [TherapeuticArea] nvarchar(max) NOT NULL,
+    [StartDate] datetime2 NOT NULL,
+    [EndDate] datetime2 NULL,
+    [Status] int NOT NULL,
+    [SponsorCompany] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ClinicalTrials] PRIMARY KEY ([Id])
+);
+2025-10-22 14:09:25.280 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ManufacturingSites] (
+    [Id] int NOT NULL IDENTITY,
+    [SiteCode] nvarchar(max) NOT NULL,
+    [SiteName] nvarchar(max) NOT NULL,
+    [Country] nvarchar(max) NOT NULL,
+    [Region] nvarchar(max) NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [Capabilities] int NOT NULL,
+    [DailyCapacity] int NOT NULL,
+    [CurrentUtilization] int NOT NULL,
+    [Status] int NOT NULL,
+    [GmpCertification] nvarchar(max) NOT NULL,
+    [LastInspectionDate] datetime2 NOT NULL,
+    [NextInspectionDate] datetime2 NOT NULL,
+    [QualityRating] nvarchar(max) NOT NULL,
+    [AverageLeadTime] time NOT NULL,
+    [OnTimeDeliveryRate] decimal(5,4) NOT NULL,
+    [QualityYieldRate] decimal(5,4) NOT NULL,
+    CONSTRAINT [PK_ManufacturingSites] PRIMARY KEY ([Id])
+);
+2025-10-22 14:09:25.304 -04:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ClinicalSites] (
+    [Id] int NOT NULL IDENTITY,
+    [SiteNumber] nvarchar(450) NOT NULL,
+    [SiteName] nvarchar(max) NOT NULL,
+    [Country] nvarchar(max) NOT NULL,
+    [Region] nvarchar(max) NOT NULL,
+    [City] nvarchar(max) NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [PrincipalInvestigator] nvarchar(max) NOT NULL,
+    [ContactEmail] nvarchar(max) NOT NULL,
+    [ContactPhone] nvarchar(max) NOT NULL,
+    [Status] int NOT NULL,
+    [ActivationDate] datetime2 NOT NULL,
+    [MaxPatientCapacity] int NULL,
+    [CurrentPatientCount] int NOT NULL,
+    [DepotAssignment] nvarchar(max) NOT NULL,
+    [StandardDeliveryTime] time NOT NULL,
+    [RequiresSpecialHandling] bit NOT NULL,
+    [StorageConditions] nvarchar(max) NOT NULL,
+    [ClinicalTrialId] int NOT NULL,
+    CONSTRAINT [PK_ClinicalSites] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ClinicalSites_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:09:25.340 -04:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyPlans] (
+    [Id] int NOT NULL IDENTITY,
+    [PlanName] nvarchar(max) NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [ClinicalTrialId] int NOT NULL,
+    [PlanStartDate] datetime2 NOT NULL,
+    [PlanEndDate] datetime2 NOT NULL,
+    [Status] int NOT NULL,
+    [TotalPatientForecast] int NOT NULL,
+    [CurrentPatientCount] int NOT NULL,
+    [DosesPerPatient] decimal(8,2) NOT NULL,
+    [SafetyStock] decimal(5,4) NOT NULL,
+    [WastageRate] decimal(5,4) NOT NULL,
+    [ManufacturingLeadTime] time NOT NULL,
+    [DistributionLeadTime] time NOT NULL,
+    [MinimumOrderQuantity] int NOT NULL,
+    [MaximumOrderQuantity] int NOT NULL,
+    [ShelfLife] time NOT NULL,
+    [NextSupplyDate] datetime2 NULL,
+    [PredictedShortfall] int NULL,
+    [PredictedStockoutDate] datetime2 NULL,
+    [SupplyRisk] int NOT NULL,
+    [RiskMitigationPlan] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyPlans] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyPlans_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:09:25.369 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ProductionPlans] (
+    [Id] int NOT NULL IDENTITY,
+    [PlanNumber] nvarchar(max) NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [ManufacturingSiteId] int NOT NULL,
+    [PlannedStartDate] datetime2 NOT NULL,
+    [PlannedEndDate] datetime2 NOT NULL,
+    [ActualStartDate] datetime2 NULL,
+    [ActualEndDate] datetime2 NULL,
+    [PlannedQuantity] int NOT NULL,
+    [ActualQuantity] int NULL,
+    [Status] int NOT NULL,
+    [Priority] int NOT NULL,
+    [RequiredEquipment] nvarchar(max) NOT NULL,
+    [RequiredMaterials] nvarchar(max) NOT NULL,
+    [RequiredPersonnel] int NOT NULL,
+    [EstimatedCost] decimal(12,2) NOT NULL,
+    [QualitySpecifications] nvarchar(max) NOT NULL,
+    [RegulatoryRequirements] nvarchar(max) NOT NULL,
+    [GmpCompliant] bit NOT NULL,
+    [PercentComplete] decimal(5,2) NOT NULL,
+    [CurrentPhase] nvarchar(max) NOT NULL,
+    [LastUpdateDate] datetime2 NULL,
+    [Notes] nvarchar(max) NOT NULL,
+    [PredictedCompletionDate] datetime2 NULL,
+    [ProductionRisk] int NOT NULL,
+    [RiskFactors] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ProductionPlans] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ProductionPlans_ManufacturingSites_ManufacturingSiteId] FOREIGN KEY ([ManufacturingSiteId]) REFERENCES [ManufacturingSites] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:09:25.409 -04:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [InventoryItems] (
+    [Id] int NOT NULL IDENTITY,
+    [ProductCode] nvarchar(450) NOT NULL,
+    [ProductName] nvarchar(max) NOT NULL,
+    [BatchNumber] nvarchar(450) NOT NULL,
+    [SerialNumber] nvarchar(max) NOT NULL,
+    [ExpiryDate] datetime2 NOT NULL,
+    [ManufactureDate] datetime2 NOT NULL,
+    [Quantity] int NOT NULL,
+    [Unit] nvarchar(max) NOT NULL,
+    [Status] int NOT NULL,
+    [StorageCondition] nvarchar(max) NOT NULL,
+    [Temperature] decimal(5,2) NOT NULL,
+    [Humidity] decimal(5,2) NOT NULL,
+    [CurrentLocation] nvarchar(max) NOT NULL,
+    [LocationType] int NOT NULL,
+    [LastMovementDate] datetime2 NOT NULL,
+    [SupplierName] nvarchar(max) NOT NULL,
+    [ReceivedDate] datetime2 NOT NULL,
+    [QualityStatus] nvarchar(max) NOT NULL,
+    [IsQuarantined] bit NOT NULL,
+    [QuarantineReason] nvarchar(max) NOT NULL,
+    [PredictedDepletionDate] datetime2 NULL,
+    [ReorderPoint] int NULL,
+    [SupplyRisk] int NOT NULL,
+    [ClinicalTrialId] int NULL,
+    [ClinicalSiteId] int NULL,
+    [ManufacturingSiteId] int NULL,
+    CONSTRAINT [PK_InventoryItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_InventoryItems_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]),
+    CONSTRAINT [FK_InventoryItems_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]),
+    CONSTRAINT [FK_InventoryItems_ManufacturingSites_ManufacturingSiteId] FOREIGN KEY ([ManufacturingSiteId]) REFERENCES [ManufacturingSites] ([Id])
+);
+2025-10-22 14:09:25.435 -04:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Shipments] (
+    [Id] int NOT NULL IDENTITY,
+    [ShipmentNumber] nvarchar(max) NOT NULL,
+    [TrackingNumber] nvarchar(450) NOT NULL,
+    [Type] int NOT NULL,
+    [Status] int NOT NULL,
+    [Priority] int NOT NULL,
+    [OriginLocation] nvarchar(max) NOT NULL,
+    [DestinationLocation] nvarchar(max) NOT NULL,
+    [OriginSiteId] int NULL,
+    [DestinationSiteId] int NULL,
+    [PlannedShipDate] datetime2 NOT NULL,
+    [ActualShipDate] datetime2 NULL,
+    [PlannedDeliveryDate] datetime2 NOT NULL,
+    [ActualDeliveryDate] datetime2 NULL,
+    [CarrierName] nvarchar(max) NOT NULL,
+    [ServiceLevel] nvarchar(max) NOT NULL,
+    [ShippingCost] decimal(10,2) NOT NULL,
+    [PackagingType] nvarchar(max) NOT NULL,
+    [RequiresTemperatureControl] bit NOT NULL,
+    [MinTemperature] decimal(5,2) NULL,
+    [MaxTemperature] decimal(5,2) NULL,
+    [CurrentLocation] nvarchar(max) NOT NULL,
+    [LastLocationUpdate] datetime2 NOT NULL,
+    [CurrentTemperature] decimal(5,2) NULL,
+    [CurrentHumidity] decimal(5,2) NULL,
+    [TemperatureExcursion] bit NOT NULL,
+    [ExcursionDetails] nvarchar(max) NOT NULL,
+    [PredictedDeliveryDate] datetime2 NULL,
+    [DeliveryRisk] int NOT NULL,
+    [RiskFactors] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_Shipments] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Shipments_ClinicalSites_DestinationSiteId] FOREIGN KEY ([DestinationSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE NO ACTION,
+    CONSTRAINT [FK_Shipments_ManufacturingSites_OriginSiteId] FOREIGN KEY ([OriginSiteId]) REFERENCES [ManufacturingSites] ([Id]) ON DELETE NO ACTION
+);
+2025-10-22 14:09:25.453 -04:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyRequests] (
+    [Id] int NOT NULL IDENTITY,
+    [RequestNumber] nvarchar(max) NOT NULL,
+    [ClinicalSiteId] int NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [RequestedQuantity] int NOT NULL,
+    [RequestDate] datetime2 NOT NULL,
+    [RequiredDate] datetime2 NOT NULL,
+    [Priority] int NOT NULL,
+    [Status] int NOT NULL,
+    [Justification] nvarchar(max) NOT NULL,
+    [RequestedBy] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyRequests] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyRequests_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:09:25.501 -04:00 [ERR] Failed executing DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyPlanItems] (
+    [Id] int NOT NULL IDENTITY,
+    [SupplyPlanId] int NOT NULL,
+    [ClinicalSiteId] int NOT NULL,
+    [PlannedDeliveryDate] datetime2 NOT NULL,
+    [PlannedQuantity] int NOT NULL,
+    [ActualQuantity] int NULL,
+    [ActualDeliveryDate] datetime2 NULL,
+    [Status] int NOT NULL,
+    CONSTRAINT [PK_SupplyPlanItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyPlanItems_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_SupplyPlanItems_SupplyPlans_SupplyPlanId] FOREIGN KEY ([SupplyPlanId]) REFERENCES [SupplyPlans] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:09:25.518 -04:00 [ERR] Error creating database or seeding data
+Microsoft.Data.SqlClient.SqlException (0x80131904): Introducing FOREIGN KEY constraint 'FK_SupplyPlanItems_SupplyPlans_SupplyPlanId' on table 'SupplyPlanItems' may cause cycles or multiple cascade paths. Specify ON DELETE NO ACTION or ON UPDATE NO ACTION, or modify other FOREIGN KEY constraints.
+Could not create constraint or index. See previous errors.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__208_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.MigrationCommandExecutor.ExecuteNonQueryAsync(IEnumerable`1 migrationCommands, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\Users\bhusas\source\repos\Test\Program.cs:line 87
+ClientConnectionId:2db492e0-af4b-4932-ae90-b19e9f947ac9
+Error Number:1785,State:0,Class:16
+2025-10-22 14:09:25.837 -04:00 [INF] Now listening on: http://localhost:5000
+2025-10-22 14:09:25.844 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-22 14:09:25.848 -04:00 [INF] Hosting environment: Production
+2025-10-22 14:09:25.851 -04:00 [INF] Content root path: C:\Users\bhusas\source\repos\Test
+2025-10-22 14:09:47.410 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/health - null null
+2025-10-22 14:09:47.444 -04:00 [WRN] Failed to determine the https port for redirect.
+2025-10-22 14:09:47.452 -04:00 [INF] Executing endpoint 'HTTP: GET /health'
+2025-10-22 14:09:47.467 -04:00 [INF] Executed endpoint 'HTTP: GET /health'
+2025-10-22 14:09:47.473 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/health - 200 null application/json; charset=utf-8 64.62ms
+2025-10-22 14:10:16.217 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/supplychain/dashboard - null null
+2025-10-22 14:10:16.227 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.SupplyChainController.GetDashboard (ClinicalControlTower)'
+2025-10-22 14:10:16.258 -04:00 [INF] Route matched with {action = "GetDashboard", controller = "SupplyChain"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ClinicalControlTower.Services.SupplyChainDashboard]] GetDashboard() on controller ClinicalControlTower.Controllers.SupplyChainController (ClinicalControlTower).
+2025-10-22 14:10:16.866 -04:00 [ERR] Failed executing DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [ClinicalTrials] AS [c]
+WHERE [c].[Status] = 2
+2025-10-22 14:10:16.892 -04:00 [ERR] An exception occurred while iterating over the results of a query for context type 'ClinicalControlTower.Data.ClinicalControlTowerContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ClinicalTrials'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:2db492e0-af4b-4932-ae90-b19e9f947ac9
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ClinicalTrials'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:2db492e0-af4b-4932-ae90-b19e9f947ac9
+Error Number:208,State:1,Class:16
+2025-10-22 14:10:16.916 -04:00 [ERR] Error retrieving dashboard data
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'ClinicalTrials'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at ClinicalControlTower.Services.SupplyChainAnalyticsService.GetDashboardDataAsync() in C:\Users\bhusas\source\repos\Test\Services\SupplyChainAnalyticsService.cs:line 22
+   at ClinicalControlTower.Controllers.SupplyChainController.GetDashboard() in C:\Users\bhusas\source\repos\Test\Controllers\SupplyChainController.cs:line 30
+ClientConnectionId:2db492e0-af4b-4932-ae90-b19e9f947ac9
+Error Number:208,State:1,Class:16
+2025-10-22 14:10:16.945 -04:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2025-10-22 14:10:16.963 -04:00 [INF] Executed action ClinicalControlTower.Controllers.SupplyChainController.GetDashboard (ClinicalControlTower) in 693.7001ms
+2025-10-22 14:10:16.970 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.SupplyChainController.GetDashboard (ClinicalControlTower)'
+2025-10-22 14:10:16.982 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/supplychain/dashboard - 500 null text/plain; charset=utf-8 764.8247ms
+2025-10-22 14:11:36.733 -04:00 [INF] Starting Clinical Control Tower Platform
+2025-10-22 14:11:39.816 -04:00 [INF] Executed DbCommand (52ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-22 14:11:40.006 -04:00 [INF] Executed DbCommand (147ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-22 14:11:40.711 -04:00 [INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ClinicalTrials] (
+    [Id] int NOT NULL IDENTITY,
+    [TrialNumber] nvarchar(450) NOT NULL,
+    [StudyName] nvarchar(max) NOT NULL,
+    [Phase] nvarchar(max) NOT NULL,
+    [TherapeuticArea] nvarchar(max) NOT NULL,
+    [StartDate] datetime2 NOT NULL,
+    [EndDate] datetime2 NULL,
+    [Status] int NOT NULL,
+    [SponsorCompany] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ClinicalTrials] PRIMARY KEY ([Id])
+);
+2025-10-22 14:11:40.773 -04:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ManufacturingSites] (
+    [Id] int NOT NULL IDENTITY,
+    [SiteCode] nvarchar(max) NOT NULL,
+    [SiteName] nvarchar(max) NOT NULL,
+    [Country] nvarchar(max) NOT NULL,
+    [Region] nvarchar(max) NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [Capabilities] int NOT NULL,
+    [DailyCapacity] int NOT NULL,
+    [CurrentUtilization] int NOT NULL,
+    [Status] int NOT NULL,
+    [GmpCertification] nvarchar(max) NOT NULL,
+    [LastInspectionDate] datetime2 NOT NULL,
+    [NextInspectionDate] datetime2 NOT NULL,
+    [QualityRating] nvarchar(max) NOT NULL,
+    [AverageLeadTime] time NOT NULL,
+    [OnTimeDeliveryRate] decimal(5,4) NOT NULL,
+    [QualityYieldRate] decimal(5,4) NOT NULL,
+    CONSTRAINT [PK_ManufacturingSites] PRIMARY KEY ([Id])
+);
+2025-10-22 14:11:40.794 -04:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ClinicalSites] (
+    [Id] int NOT NULL IDENTITY,
+    [SiteNumber] nvarchar(450) NOT NULL,
+    [SiteName] nvarchar(max) NOT NULL,
+    [Country] nvarchar(max) NOT NULL,
+    [Region] nvarchar(max) NOT NULL,
+    [City] nvarchar(max) NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [PrincipalInvestigator] nvarchar(max) NOT NULL,
+    [ContactEmail] nvarchar(max) NOT NULL,
+    [ContactPhone] nvarchar(max) NOT NULL,
+    [Status] int NOT NULL,
+    [ActivationDate] datetime2 NOT NULL,
+    [MaxPatientCapacity] int NULL,
+    [CurrentPatientCount] int NOT NULL,
+    [DepotAssignment] nvarchar(max) NOT NULL,
+    [StandardDeliveryTime] time NOT NULL,
+    [RequiresSpecialHandling] bit NOT NULL,
+    [StorageConditions] nvarchar(max) NOT NULL,
+    [ClinicalTrialId] int NOT NULL,
+    CONSTRAINT [PK_ClinicalSites] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ClinicalSites_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:40.827 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyPlans] (
+    [Id] int NOT NULL IDENTITY,
+    [PlanName] nvarchar(max) NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [ClinicalTrialId] int NOT NULL,
+    [PlanStartDate] datetime2 NOT NULL,
+    [PlanEndDate] datetime2 NOT NULL,
+    [Status] int NOT NULL,
+    [TotalPatientForecast] int NOT NULL,
+    [CurrentPatientCount] int NOT NULL,
+    [DosesPerPatient] decimal(8,2) NOT NULL,
+    [SafetyStock] decimal(5,4) NOT NULL,
+    [WastageRate] decimal(5,4) NOT NULL,
+    [ManufacturingLeadTime] time NOT NULL,
+    [DistributionLeadTime] time NOT NULL,
+    [MinimumOrderQuantity] int NOT NULL,
+    [MaximumOrderQuantity] int NOT NULL,
+    [ShelfLife] time NOT NULL,
+    [NextSupplyDate] datetime2 NULL,
+    [PredictedShortfall] int NULL,
+    [PredictedStockoutDate] datetime2 NULL,
+    [SupplyRisk] int NOT NULL,
+    [RiskMitigationPlan] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyPlans] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyPlans_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:41.036 -04:00 [INF] Executed DbCommand (78ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ProductionPlans] (
+    [Id] int NOT NULL IDENTITY,
+    [PlanNumber] nvarchar(max) NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [ManufacturingSiteId] int NOT NULL,
+    [PlannedStartDate] datetime2 NOT NULL,
+    [PlannedEndDate] datetime2 NOT NULL,
+    [ActualStartDate] datetime2 NULL,
+    [ActualEndDate] datetime2 NULL,
+    [PlannedQuantity] int NOT NULL,
+    [ActualQuantity] int NULL,
+    [Status] int NOT NULL,
+    [Priority] int NOT NULL,
+    [RequiredEquipment] nvarchar(max) NOT NULL,
+    [RequiredMaterials] nvarchar(max) NOT NULL,
+    [RequiredPersonnel] int NOT NULL,
+    [EstimatedCost] decimal(12,2) NOT NULL,
+    [QualitySpecifications] nvarchar(max) NOT NULL,
+    [RegulatoryRequirements] nvarchar(max) NOT NULL,
+    [GmpCompliant] bit NOT NULL,
+    [PercentComplete] decimal(5,2) NOT NULL,
+    [CurrentPhase] nvarchar(max) NOT NULL,
+    [LastUpdateDate] datetime2 NULL,
+    [Notes] nvarchar(max) NOT NULL,
+    [PredictedCompletionDate] datetime2 NULL,
+    [ProductionRisk] int NOT NULL,
+    [RiskFactors] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ProductionPlans] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ProductionPlans_ManufacturingSites_ManufacturingSiteId] FOREIGN KEY ([ManufacturingSiteId]) REFERENCES [ManufacturingSites] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:41.069 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [InventoryItems] (
+    [Id] int NOT NULL IDENTITY,
+    [ProductCode] nvarchar(450) NOT NULL,
+    [ProductName] nvarchar(max) NOT NULL,
+    [BatchNumber] nvarchar(450) NOT NULL,
+    [SerialNumber] nvarchar(max) NOT NULL,
+    [ExpiryDate] datetime2 NOT NULL,
+    [ManufactureDate] datetime2 NOT NULL,
+    [Quantity] int NOT NULL,
+    [Unit] nvarchar(max) NOT NULL,
+    [Status] int NOT NULL,
+    [StorageCondition] nvarchar(max) NOT NULL,
+    [Temperature] decimal(5,2) NOT NULL,
+    [Humidity] decimal(5,2) NOT NULL,
+    [CurrentLocation] nvarchar(max) NOT NULL,
+    [LocationType] int NOT NULL,
+    [LastMovementDate] datetime2 NOT NULL,
+    [SupplierName] nvarchar(max) NOT NULL,
+    [ReceivedDate] datetime2 NOT NULL,
+    [QualityStatus] nvarchar(max) NOT NULL,
+    [IsQuarantined] bit NOT NULL,
+    [QuarantineReason] nvarchar(max) NOT NULL,
+    [PredictedDepletionDate] datetime2 NULL,
+    [ReorderPoint] int NULL,
+    [SupplyRisk] int NOT NULL,
+    [ClinicalTrialId] int NULL,
+    [ClinicalSiteId] int NULL,
+    [ManufacturingSiteId] int NULL,
+    CONSTRAINT [PK_InventoryItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_InventoryItems_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]),
+    CONSTRAINT [FK_InventoryItems_ClinicalTrials_ClinicalTrialId] FOREIGN KEY ([ClinicalTrialId]) REFERENCES [ClinicalTrials] ([Id]),
+    CONSTRAINT [FK_InventoryItems_ManufacturingSites_ManufacturingSiteId] FOREIGN KEY ([ManufacturingSiteId]) REFERENCES [ManufacturingSites] ([Id])
+);
+2025-10-22 14:11:41.094 -04:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Shipments] (
+    [Id] int NOT NULL IDENTITY,
+    [ShipmentNumber] nvarchar(max) NOT NULL,
+    [TrackingNumber] nvarchar(450) NOT NULL,
+    [Type] int NOT NULL,
+    [Status] int NOT NULL,
+    [Priority] int NOT NULL,
+    [OriginLocation] nvarchar(max) NOT NULL,
+    [DestinationLocation] nvarchar(max) NOT NULL,
+    [OriginSiteId] int NULL,
+    [DestinationSiteId] int NULL,
+    [PlannedShipDate] datetime2 NOT NULL,
+    [ActualShipDate] datetime2 NULL,
+    [PlannedDeliveryDate] datetime2 NOT NULL,
+    [ActualDeliveryDate] datetime2 NULL,
+    [CarrierName] nvarchar(max) NOT NULL,
+    [ServiceLevel] nvarchar(max) NOT NULL,
+    [ShippingCost] decimal(10,2) NOT NULL,
+    [PackagingType] nvarchar(max) NOT NULL,
+    [RequiresTemperatureControl] bit NOT NULL,
+    [MinTemperature] decimal(5,2) NULL,
+    [MaxTemperature] decimal(5,2) NULL,
+    [CurrentLocation] nvarchar(max) NOT NULL,
+    [LastLocationUpdate] datetime2 NOT NULL,
+    [CurrentTemperature] decimal(5,2) NULL,
+    [CurrentHumidity] decimal(5,2) NULL,
+    [TemperatureExcursion] bit NOT NULL,
+    [ExcursionDetails] nvarchar(max) NOT NULL,
+    [PredictedDeliveryDate] datetime2 NULL,
+    [DeliveryRisk] int NOT NULL,
+    [RiskFactors] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_Shipments] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Shipments_ClinicalSites_DestinationSiteId] FOREIGN KEY ([DestinationSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE NO ACTION,
+    CONSTRAINT [FK_Shipments_ManufacturingSites_OriginSiteId] FOREIGN KEY ([OriginSiteId]) REFERENCES [ManufacturingSites] ([Id]) ON DELETE NO ACTION
+);
+2025-10-22 14:11:41.131 -04:00 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyRequests] (
+    [Id] int NOT NULL IDENTITY,
+    [RequestNumber] nvarchar(max) NOT NULL,
+    [ClinicalSiteId] int NOT NULL,
+    [ProductCode] nvarchar(max) NOT NULL,
+    [RequestedQuantity] int NOT NULL,
+    [RequestDate] datetime2 NOT NULL,
+    [RequiredDate] datetime2 NOT NULL,
+    [Priority] int NOT NULL,
+    [Status] int NOT NULL,
+    [Justification] nvarchar(max) NOT NULL,
+    [RequestedBy] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_SupplyRequests] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyRequests_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:41.225 -04:00 [INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [SupplyPlanItems] (
+    [Id] int NOT NULL IDENTITY,
+    [SupplyPlanId] int NOT NULL,
+    [ClinicalSiteId] int NOT NULL,
+    [PlannedDeliveryDate] datetime2 NOT NULL,
+    [PlannedQuantity] int NOT NULL,
+    [ActualQuantity] int NULL,
+    [ActualDeliveryDate] datetime2 NULL,
+    [Status] int NOT NULL,
+    CONSTRAINT [PK_SupplyPlanItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_SupplyPlanItems_ClinicalSites_ClinicalSiteId] FOREIGN KEY ([ClinicalSiteId]) REFERENCES [ClinicalSites] ([Id]) ON DELETE NO ACTION,
+    CONSTRAINT [FK_SupplyPlanItems_SupplyPlans_SupplyPlanId] FOREIGN KEY ([SupplyPlanId]) REFERENCES [SupplyPlans] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:41.281 -04:00 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ProductionBatches] (
+    [Id] int NOT NULL IDENTITY,
+    [ProductionPlanId] int NOT NULL,
+    [BatchNumber] nvarchar(max) NOT NULL,
+    [StartDate] datetime2 NOT NULL,
+    [EndDate] datetime2 NULL,
+    [Quantity] int NOT NULL,
+    [Status] int NOT NULL,
+    [YieldRate] decimal(5,4) NOT NULL,
+    [QualityResults] nvarchar(max) NOT NULL,
+    [PassedQc] bit NOT NULL,
+    [ReleaseDate] datetime2 NULL,
+    CONSTRAINT [PK_ProductionBatches] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ProductionBatches_ProductionPlans_ProductionPlanId] FOREIGN KEY ([ProductionPlanId]) REFERENCES [ProductionPlans] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:41.368 -04:00 [INF] Executed DbCommand (62ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [ShipmentItems] (
+    [Id] int NOT NULL IDENTITY,
+    [ShipmentId] int NOT NULL,
+    [InventoryItemId] int NOT NULL,
+    [Quantity] int NOT NULL,
+    [PackagingDetails] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_ShipmentItems] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_ShipmentItems_InventoryItems_InventoryItemId] FOREIGN KEY ([InventoryItemId]) REFERENCES [InventoryItems] ([Id]) ON DELETE CASCADE,
+    CONSTRAINT [FK_ShipmentItems_Shipments_ShipmentId] FOREIGN KEY ([ShipmentId]) REFERENCES [Shipments] ([Id]) ON DELETE CASCADE
+);
+2025-10-22 14:11:41.482 -04:00 [INF] Executed DbCommand (70ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ClinicalSites_ClinicalTrialId] ON [ClinicalSites] ([ClinicalTrialId]);
+2025-10-22 14:11:41.544 -04:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ClinicalSites_SiteNumber] ON [ClinicalSites] ([SiteNumber]);
+2025-10-22 14:11:41.569 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ClinicalTrials_TrialNumber] ON [ClinicalTrials] ([TrialNumber]);
+2025-10-22 14:11:41.594 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_InventoryItems_BatchNumber] ON [InventoryItems] ([BatchNumber]);
+2025-10-22 14:11:41.619 -04:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_InventoryItems_ClinicalSiteId] ON [InventoryItems] ([ClinicalSiteId]);
+2025-10-22 14:11:41.636 -04:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_InventoryItems_ClinicalTrialId] ON [InventoryItems] ([ClinicalTrialId]);
+2025-10-22 14:11:41.645 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_InventoryItems_ManufacturingSiteId] ON [InventoryItems] ([ManufacturingSiteId]);
+2025-10-22 14:11:41.662 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_InventoryItems_ProductCode] ON [InventoryItems] ([ProductCode]);
+2025-10-22 14:11:41.677 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ProductionBatches_ProductionPlanId] ON [ProductionBatches] ([ProductionPlanId]);
+2025-10-22 14:11:41.695 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ProductionPlans_ManufacturingSiteId] ON [ProductionPlans] ([ManufacturingSiteId]);
+2025-10-22 14:11:41.709 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ShipmentItems_InventoryItemId] ON [ShipmentItems] ([InventoryItemId]);
+2025-10-22 14:11:41.741 -04:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_ShipmentItems_ShipmentId] ON [ShipmentItems] ([ShipmentId]);
+2025-10-22 14:11:41.762 -04:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_Shipments_DestinationSiteId] ON [Shipments] ([DestinationSiteId]);
+2025-10-22 14:11:41.780 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_Shipments_OriginSiteId] ON [Shipments] ([OriginSiteId]);
+2025-10-22 14:11:41.793 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_Shipments_TrackingNumber] ON [Shipments] ([TrackingNumber]);
+2025-10-22 14:11:41.811 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_SupplyPlanItems_ClinicalSiteId] ON [SupplyPlanItems] ([ClinicalSiteId]);
+2025-10-22 14:11:41.821 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_SupplyPlanItems_SupplyPlanId] ON [SupplyPlanItems] ([SupplyPlanId]);
+2025-10-22 14:11:41.829 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_SupplyPlans_ClinicalTrialId] ON [SupplyPlans] ([ClinicalTrialId]);
+2025-10-22 14:11:41.944 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_SupplyRequests_ClinicalSiteId] ON [SupplyRequests] ([ClinicalSiteId]);
+2025-10-22 14:11:42.142 -04:00 [INF] Now listening on: http://localhost:5000
+2025-10-22 14:11:42.151 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-22 14:11:42.153 -04:00 [INF] Hosting environment: Production
+2025-10-22 14:11:42.157 -04:00 [INF] Content root path: C:\Users\bhusas\source\repos\Test
+2025-10-22 14:11:52.105 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2025-10-22 14:11:52.264 -04:00 [WRN] Failed to determine the https port for redirect.
+2025-10-22 14:11:52.291 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 404 0 null 189.9569ms
+2025-10-22 14:11:52.314 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/, Response status code: 404
+2025-10-22 14:15:50.766 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 14:15:50.777 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 14:15:50.800 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 14:15:50.816 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 14:15:50.874 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 63.3706ms
+2025-10-22 14:15:50.877 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 14:15:50.879 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 112.8934ms
+2025-10-22 14:16:07.868 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 14:16:07.877 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 14:16:07.881 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 14:16:07.884 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 14:16:07.894 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 11.0995ms
+2025-10-22 14:16:07.898 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 14:16:07.900 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 31.3453ms
+2025-10-22 14:16:28.481 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 14:16:28.492 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 14:16:28.494 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 14:16:28.521 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 14:16:28.529 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 30.3108ms
+2025-10-22 14:16:28.535 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 14:16:28.541 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 60.1245ms
+2025-10-22 14:16:28.679 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/favicon.ico - null null
+2025-10-22 14:16:28.687 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/favicon.ico - 404 0 null 8.0104ms
+2025-10-22 14:16:28.698 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5000/favicon.ico, Response status code: 404
+2025-10-22 14:18:28.045 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/TRK-ABC123456 - null null
+2025-10-22 14:18:28.069 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 14:18:28.130 -04:00 [INF] Route matched with {action = "GetDemoTracking", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoTracking(System.String) on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 14:18:28.221 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType5`15[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType6`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType7`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 14:18:28.320 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower) in 182.7429ms
+2025-10-22 14:18:28.330 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 14:18:28.331 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/TRK-ABC123456 - 200 null application/json; charset=utf-8 286.5553ms
+2025-10-22 14:40:41.334 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/TRK-ABC123456 - null null
+2025-10-22 14:40:41.507 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 14:40:41.564 -04:00 [INF] Route matched with {action = "GetDemoTracking", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoTracking(System.String) on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 14:40:41.642 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType5`15[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType6`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType7`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 14:40:41.683 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower) in 95.0411ms
+2025-10-22 14:40:41.889 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 14:40:41.919 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/TRK-ABC123456 - 200 null application/json; charset=utf-8 586.7418ms
+2025-10-22 14:58:40.441 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 14:58:40.515 -04:00 [INF] CORS policy execution successful.
+2025-10-22 14:58:40.530 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 14:58:40.534 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 14:58:40.548 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 14:58:40.595 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 48.5708ms
+2025-10-22 14:58:40.599 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 14:58:40.605 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 163.8843ms
+2025-10-22 15:19:29.543 -04:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 15:19:29.547 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:19:29.552 -04:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - 204 null null 9.4315ms
+2025-10-22 15:19:29.556 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:19:29.558 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:19:29.559 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:19:29.561 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:19:29.565 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:19:29.567 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 4.1424ms
+2025-10-22 15:19:29.569 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:19:29.570 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 13.7924ms
+2025-10-22 15:19:32.181 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:19:32.187 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:19:32.189 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:19:32.218 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:19:32.225 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:19:32.244 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 22.9034ms
+2025-10-22 15:19:32.248 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:19:32.249 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 68.1761ms
+2025-10-22 15:19:34.092 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:19:34.106 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:19:34.108 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:19:34.111 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:19:34.116 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:19:34.128 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 14.3878ms
+2025-10-22 15:19:34.130 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:19:34.132 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 39.9246ms
+2025-10-22 15:19:35.739 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 15:19:35.743 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:19:35.744 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:19:35.747 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:19:35.750 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:19:35.753 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 3.0298ms
+2025-10-22 15:19:35.755 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:19:35.757 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 17.9002ms
+2025-10-22 15:19:36.473 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/analytics/performance - null null
+2025-10-22 15:19:36.479 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:19:36.481 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower)'
+2025-10-22 15:19:36.488 -04:00 [INF] Route matched with {action = "GetDemoPerformanceMetrics", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoPerformanceMetrics() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:19:36.493 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType12`8[[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-22 15:19:36.497 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower) in 5.7601ms
+2025-10-22 15:19:36.499 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower)'
+2025-10-22 15:19:36.502 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/analytics/performance - 200 null application/json; charset=utf-8 28.8936ms
+2025-10-22 15:20:19.935 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 15:20:19.940 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:19.942 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:20:19.945 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:19.948 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:20:19.951 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 3.1979ms
+2025-10-22 15:20:19.953 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:20:19.955 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 20.002ms
+2025-10-22 15:20:20.313 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:20:20.317 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:20.318 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:20:20.320 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:20.323 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:20:20.326 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 3.6004ms
+2025-10-22 15:20:20.329 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:20:20.331 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 18.3833ms
+2025-10-22 15:20:20.617 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:20:20.620 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:20.621 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:20:20.623 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:20.627 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:20:20.631 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 4.4064ms
+2025-10-22 15:20:20.632 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:20:20.634 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 17.3857ms
+2025-10-22 15:20:20.953 -04:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 15:20:20.959 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:20.963 -04:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - 204 null null 10.0186ms
+2025-10-22 15:20:20.970 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:20:20.976 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:20.978 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:20:20.980 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:20.984 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:20:20.987 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 3.36ms
+2025-10-22 15:20:20.989 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:20:20.990 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 20.0349ms
+2025-10-22 15:20:21.918 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:20:21.922 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:21.924 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:20:21.930 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:21.937 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:20:21.944 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 7.1959ms
+2025-10-22 15:20:21.951 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:20:21.955 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 37.4531ms
+2025-10-22 15:20:22.452 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:20:22.459 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:22.462 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:20:22.466 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:22.473 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:20:22.478 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 5.1291ms
+2025-10-22 15:20:22.481 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:20:22.483 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 31.4962ms
+2025-10-22 15:20:23.106 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 15:20:23.116 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:23.118 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:20:23.122 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:23.131 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:20:23.140 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 8.661ms
+2025-10-22 15:20:23.147 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:20:23.153 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 47.5075ms
+2025-10-22 15:20:23.819 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:20:23.822 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:23.824 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:20:23.826 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:23.832 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:20:23.836 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 3.6516ms
+2025-10-22 15:20:23.837 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:20:23.838 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 19.4204ms
+2025-10-22 15:20:49.108 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:20:49.120 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:20:49.125 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:20:49.132 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:20:49.141 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:20:49.149 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 8.0258ms
+2025-10-22 15:20:49.156 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:20:49.161 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 53.0745ms
+2025-10-22 15:21:04.885 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/SHP-2024-002 - null null
+2025-10-22 15:21:04.889 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:04.890 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 15:21:04.892 -04:00 [INF] Route matched with {action = "GetDemoTracking", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoTracking(System.String) on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:04.895 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType5`15[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType6`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType7`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:21:04.899 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower) in 5.475ms
+2025-10-22 15:21:04.901 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 15:21:04.904 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/SHP-2024-002 - 200 null application/json; charset=utf-8 19.3017ms
+2025-10-22 15:21:21.422 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:21:21.424 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:21.425 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:21:21.426 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:21.427 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:21:21.432 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 4.1395ms
+2025-10-22 15:21:21.434 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:21:21.436 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 13.8538ms
+2025-10-22 15:21:22.844 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:21:22.849 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:22.850 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:21:22.852 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:22.855 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:21:22.858 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 3.1827ms
+2025-10-22 15:21:22.860 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:21:22.863 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 19.0291ms
+2025-10-22 15:21:23.467 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 15:21:23.469 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:23.470 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:21:23.472 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:23.476 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:21:23.482 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 5.8099ms
+2025-10-22 15:21:23.485 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:21:23.486 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 19.1635ms
+2025-10-22 15:21:24.185 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:21:24.190 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:24.192 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:21:24.194 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:24.200 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:21:24.205 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 4.4436ms
+2025-10-22 15:21:24.208 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:21:24.210 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 25.496ms
+2025-10-22 15:21:41.203 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:21:41.207 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:41.208 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:21:41.211 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:41.213 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:21:41.216 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 2.9536ms
+2025-10-22 15:21:41.218 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:21:41.219 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 16.3123ms
+2025-10-22 15:21:44.006 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 15:21:44.016 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:44.019 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:21:44.023 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:44.029 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:21:44.034 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 4.6068ms
+2025-10-22 15:21:44.037 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:21:44.039 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 32.8309ms
+2025-10-22 15:21:44.645 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/analytics/performance - null null
+2025-10-22 15:21:44.650 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:44.652 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower)'
+2025-10-22 15:21:44.653 -04:00 [INF] Route matched with {action = "GetDemoPerformanceMetrics", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoPerformanceMetrics() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:44.657 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType12`8[[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-22 15:21:44.660 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower) in 3.9909ms
+2025-10-22 15:21:44.665 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower)'
+2025-10-22 15:21:44.668 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/analytics/performance - 200 null application/json; charset=utf-8 22.3191ms
+2025-10-22 15:21:45.116 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:21:45.119 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:45.122 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:21:45.124 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:45.130 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:21:45.136 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 6.2071ms
+2025-10-22 15:21:45.139 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:21:45.141 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 25.0971ms
+2025-10-22 15:21:45.750 -04:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 15:21:45.753 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:45.754 -04:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - 204 null null 4.4003ms
+2025-10-22 15:21:45.759 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:21:45.762 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:21:45.764 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:21:45.765 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:21:45.768 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:21:45.770 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 2.5743ms
+2025-10-22 15:21:45.772 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:21:45.773 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 13.6761ms
+2025-10-22 15:36:43.284 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - null null
+2025-10-22 15:36:43.290 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:36:43.292 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:36:43.295 -04:00 [INF] Route matched with {action = "GetDemoShipmentsInTransit", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoShipmentsInTransit() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:36:43.307 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType11`13[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:36:43.327 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower) in 19.9422ms
+2025-10-22 15:36:43.336 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoShipmentsInTransit (ClinicalControlTower)'
+2025-10-22 15:36:43.339 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/in-transit - 200 null application/json; charset=utf-8 54.4253ms
+2025-10-22 15:36:56.528 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/SHP-2024-002 - null null
+2025-10-22 15:36:56.530 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:36:56.532 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 15:36:56.533 -04:00 [INF] Route matched with {action = "GetDemoTracking", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoTracking(System.String) on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:36:56.535 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType5`15[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType6`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType7`4[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:36:56.538 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower) in 2.9577ms
+2025-10-22 15:36:56.539 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoTracking (ClinicalControlTower)'
+2025-10-22 15:36:56.540 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/shipments/tracking/SHP-2024-002 - 200 null application/json; charset=utf-8 12.7498ms
+2025-10-22 15:37:07.826 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - null null
+2025-10-22 15:37:07.828 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:37:07.829 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:37:07.830 -04:00 [INF] Route matched with {action = "GetDemoCriticalInventory", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoCriticalInventory() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:37:07.835 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType8`12[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType9`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType10`2[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]][]'.
+2025-10-22 15:37:07.839 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower) in 4.407ms
+2025-10-22 15:37:07.842 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoCriticalInventory (ClinicalControlTower)'
+2025-10-22 15:37:07.844 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/inventory/critical - 200 null application/json; charset=utf-8 18.0967ms
+2025-10-22 15:37:23.585 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/alerts - null null
+2025-10-22 15:37:23.587 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:37:23.588 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:37:23.590 -04:00 [INF] Route matched with {action = "GetDemoAlerts", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoAlerts() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:37:23.593 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType4`8[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][]'.
+2025-10-22 15:37:23.597 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower) in 4.3398ms
+2025-10-22 15:37:23.603 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoAlerts (ClinicalControlTower)'
+2025-10-22 15:37:23.605 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/alerts - 200 null application/json; charset=utf-8 20.2667ms
+2025-10-22 15:39:41.725 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/analytics/performance - null null
+2025-10-22 15:39:41.729 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:39:41.729 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower)'
+2025-10-22 15:39:41.731 -04:00 [INF] Route matched with {action = "GetDemoPerformanceMetrics", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoPerformanceMetrics() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:39:41.737 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType12`8[[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-22 15:39:41.744 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower) in 7.8456ms
+2025-10-22 15:39:41.748 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoPerformanceMetrics (ClinicalControlTower)'
+2025-10-22 15:39:41.751 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/analytics/performance - 200 null application/json; charset=utf-8 25.6922ms
+2025-10-22 15:39:58.898 -04:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 15:39:58.913 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:39:58.917 -04:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - 204 null null 19.3449ms
+2025-10-22 15:39:58.936 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:39:58.948 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:39:58.952 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:39:58.957 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:39:58.967 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:39:58.976 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 9.4155ms
+2025-10-22 15:39:58.980 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:39:58.983 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 47.7325ms
+2025-10-22 15:41:15.518 -04:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 15:41:15.555 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:41:15.601 -04:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - 204 null null 82.6851ms
+2025-10-22 15:41:15.646 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:41:15.653 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:41:15.663 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:41:15.668 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:41:15.682 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:41:15.696 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 14.7798ms
+2025-10-22 15:41:15.701 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:41:15.704 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 58.2199ms
+2025-10-22 15:41:30.308 -04:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - null null
+2025-10-22 15:41:30.326 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:41:30.330 -04:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/demo/dashboard - 204 null null 20.9159ms
+2025-10-22 15:41:30.344 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - application/json null
+2025-10-22 15:41:30.353 -04:00 [INF] CORS policy execution successful.
+2025-10-22 15:41:30.357 -04:00 [INF] Executing endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:41:30.361 -04:00 [INF] Route matched with {action = "GetDemoDashboard", controller = "Demo"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GetDemoDashboard() on controller ClinicalControlTower.Controllers.DemoController (ClinicalControlTower).
+2025-10-22 15:41:30.368 -04:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`10[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType1`4[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType2`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`3[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]][], ClinicalControlTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-22 15:41:30.381 -04:00 [INF] Executed action ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower) in 13.8921ms
+2025-10-22 15:41:30.391 -04:00 [INF] Executed endpoint 'ClinicalControlTower.Controllers.DemoController.GetDemoDashboard (ClinicalControlTower)'
+2025-10-22 15:41:30.396 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/demo/dashboard - 200 null application/json; charset=utf-8 52.2191ms
